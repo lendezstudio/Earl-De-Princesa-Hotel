@@ -1,0 +1,9 @@
+# private working notes and research (kept locally, not published)
+research/
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+__pycache__/
